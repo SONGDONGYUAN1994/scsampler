@@ -20,7 +20,7 @@ def uclab(X, n, alpha, drop_start=1, drop_rate=0):
     X = X/r
     # step 0
     initial_index = np.random.randint(N, size=1)
-    sample_index[0] = initial_index
+    sample_index[0] = initial_index[0]
     distances = distance.cdist(np.expand_dims(X[sample_index[0],:], axis=0), X).flatten()
     distances[initial_index] = -1
     d_index = np.argwhere(distances != -1).flatten()
